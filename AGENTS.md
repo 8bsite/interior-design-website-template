@@ -14,15 +14,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md or `previe
 
 ## Keep
 - Every `id`, `data-8b-section`, `data-8b-motion` and `data-8b-part` (`section:<id>` styles, `scene:<id>` animation).
-- The motion parts `motion-gate` (head: sets `data-8b-live` on `<html>` only with scroll-driven animation support and no reduced motion), `motion-kit` and `motion`, and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
-- Selectors the scripts use:
-  - `section-script:contact`: `.contact__form` `.contact__status`
-  - `section-script:nav`: `.nav__menu` `.nav__close`
-  - `scene-script:method`: `.method__tile`
-  - `scene-script:alphabet`: `.alphabet__g` `.alphabet__entry` `.alphabet__letter`
-  - `scene-script:rooms`: `.rooms__stage` `.rooms__head` `.rooms__sheet` `.rooms__photo`
-  - `scene-script:light`: `.light__hour` `.light__wall`
-  - `scene-script:sittings`: `.sittings__chain` `.sittings__slide` `.sittings__line` `.sittings__pip`
+- The parts `tokens`, `base`, `system`, `layers`, `layout`, `motion` and the `8b` style and script (motion runs only inside `@media (prefers-reduced-motion: no-preference)` and `@supports (animation-timeline: view())`, and the script checks the same), and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
 - `style="--len:N"` = characters in that display line, spaces included: `Colour first` is 12.
 - The contact word "Bonjour" is split into one span per letter with style="--len:7" (the character count); change both together if the word changes. The Colour first pair has style="--len:12".
 - The Sittings section is drawn for four: the SVG chain places four rings at fixed cx positions (150, 383, 617, 850) with per-ring colours set by nth-child in the CSS, the sittings scene CSS slides rings two to four by fixed distances (233, 467 and 700 px), and the steps grid has four columns; to change the number, edit the rings, their colours, those slide rules and the steps together.
@@ -38,7 +30,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md or `previe
 - See the rooms tile in the first section: now #rooms; owner's target: keep, or a page with your full portfolio.
 - Contact form (Send a note): now action="#": it checks the required fields and shows a thank-you line, nothing is sent; owner's target: your form service (Formspree, Netlify Forms) or your own endpoint.
 - Instagram and Pinterest links in the footer: now the home pages https://www.instagram.com/ and https://www.pinterest.com/; owner's target: your own profile addresses.
-- The form in `#contact` (fields `name`, `email`, `room`, `message`) sends nothing; `section-script:contact` handles its submit in the page (read it before you connect a service). Formspree: `action="https://formspree.io/f/<id>"` and `fetch` POST `new FormData(form)` first. Netlify: `data-netlify="true"` and a hidden `form-name`. Or delete it and the script.
+- The form in `#contact` (fields `name`, `email`, `room`, `message`) sends nothing. Formspree: `action="https://formspree.io/f/<id>"` and `fetch` POST `new FormData(form)` first. Netlify: `data-netlify="true"` and a hidden `form-name`. Or delete it.
 - The name Pervenche (any letter case); the favicon letter and colours in `<link rel="icon">`.
 - Photos (7, Unsplash: method 1, rooms 6): `src`, no `srcset`/`sizes`, `width`/`height` to the ratio, `alt`, CREDITS.md.
 - `<title>`, meta description, og tags.
