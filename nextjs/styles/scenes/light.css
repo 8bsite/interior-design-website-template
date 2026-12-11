@@ -1,0 +1,14 @@
+/* scene:light: from the HTML version's <style data-8b-part="scene:light"> block */
+@layer template.scenes {
+@property --light-warm { syntax: "<number>"; inherits: false; initial-value: 0; }
+@property --light-night { syntax: "<number>"; inherits: false; initial-value: 0; }
+[data-8b-live] #light .light__wall { view-timeline: --light-wall block; view-timeline-inset: 0; background: color-mix(in oklab, color-mix(in oklab, var(--color-2), var(--color-3) calc(var(--light-warm) * 32%)), var(--color-5) calc(var(--light-night) * 72%)); animation-name: light-wall; }
+[data-8b-live] #light .light__sun { animation-name: light-sun; }
+[data-8b-live] #light .light__lamp { animation-name: light-lamp; }
+[data-8b-live] #light .light__wall, [data-8b-live] #light .light__sun, [data-8b-live] #light .light__lamp { animation-timeline: --light-wall; animation-range: cover 20vh cover calc(100% - 20vh); animation-timing-function: linear; animation-fill-mode: both; }
+[data-8b-live] #light .light__hour.is-now::before { transform: scale(1); }
+[data-8b-live] #light .light__hour.is-now .light__when { color: var(--color-5); }
+@keyframes light-wall { 0%, 33.3333% { --light-warm: 0; --light-night: 0; } 66.6667% { --light-warm: 1; --light-night: 0; } 100% { --light-warm: 0.25; --light-night: 1; } }
+@keyframes light-sun { 0% { transform: translateX(90%) skewX(24deg) scale(1, 0.78); opacity: 1; animation-timing-function: cubic-bezier(0.61, 1, 0.88, 1); } 33.3333% { transform: translateX(0%) skewX(0deg) scale(1, 1); opacity: 1; animation-timing-function: cubic-bezier(0.12, 0, 0.39, 0); } 66.6667% { transform: translateX(-95%) skewX(-28deg) scale(1, 1.35); opacity: 1; animation-timing-function: linear; } 90%, 100% { transform: translateX(-95%) skewX(-28deg) scale(1, 1.7); opacity: 0; } }
+@keyframes light-lamp { 0%, 78.3333% { transform: scale(0); animation-timing-function: linear(0, 0.1207, 0.2329, 0.3369, 0.433, 0.5215, 0.6026, 0.6767, 0.744, 0.8048, 0.8594, 0.908, 0.951, 0.9886, 1.0211, 1.0488, 1.072, 1.0909, 1.1059, 1.1171, 1.125, 1.1297, 1.1316, 1.131, 1.128, 1.123, 1.1164, 1.1083, 1.099, 1.0889, 1.0781, 1.0671, 1.056, 1.0452, 1.0349, 1.0254, 1.017, 1.01, 1.0046, 1.0012, 1); } 98.3333%, 100% { transform: scale(1); } }
+}

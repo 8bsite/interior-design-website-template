@@ -1,0 +1,21 @@
+/* section:footer: from the HTML version's <style data-8b-part="section:footer"> block */
+@layer template.sections {
+  #footer { padding: clamp(3rem, 6vw, 5rem) 0 0; background: var(--color-1); color: var(--color-2); }
+  #footer .footer__grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 2.5rem; padding: 0 var(--space-1) clamp(3rem, 6vw, 4.5rem); }
+  #footer .footer__about { display: grid; gap: 1.25rem; align-content: start; }
+  #footer .footer__about .m-text { max-width: 28ch; }
+  #footer .footer__brand { font-family: var(--font-1); font-size: clamp(3.5rem, 8vw, 7rem); font-weight: 500; font-stretch: 50%; font-variation-settings: "opsz" 144; line-height: .9; }
+  #footer .footer__col { display: grid; align-content: start; gap: .6rem; }
+  #footer .footer__col h2 { margin-bottom: .4rem; }
+  #footer .footer__bottom { position: relative; }
+  #footer .footer__line { position: absolute; inset: 0 0 auto; height: 1px; background: var(--color-2); }
+  #footer .footer__strip { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; padding: 1.15rem var(--space-1) 1.4rem; }
+  #footer .footer__strip li:nth-child(2) { text-align: center; }
+  #footer .footer__strip li:nth-child(3) { text-align: right; }
+  @media (max-width: 760px) {
+    #footer .footer__grid { grid-template-columns: 1fr 1fr; }
+    #footer .footer__about { grid-column: 1 / -1; }
+    #footer .footer__strip { grid-template-columns: 1fr; gap: .35rem; }
+    #footer .footer__strip li:nth-child(n) { text-align: left; }
+  }
+}

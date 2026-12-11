@@ -1,0 +1,106 @@
+/* section:method: from the HTML version's <style data-8b-part="section:method"> block */
+@layer template.sections {
+  #method { position: relative; z-index: 1; container-type: inline-size; }
+  #method .method__grid { display: grid; grid-template-columns: repeat(6, 1fr); grid-auto-rows: minmax(calc(100cqi / 6), auto); grid-template-areas:
+      "petals arrow socket socket text text"
+      "rings rings socket socket text text"
+      "photo photo photo plus halves stars"; }
+  #method .method__tile { position: relative; overflow: hidden; min-width: 0; }
+  #method .method__tile--petals { grid-area: petals; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; background: var(--color-1); }
+  #method .method__petal { background: var(--color-3); }
+  #method .method__petal:nth-child(1) { border-radius: 100% 0 0 0; transform-origin: 100% 100%; }
+  #method .method__petal:nth-child(2) { border-radius: 0 0 0 100%; transform-origin: 0 0; background: var(--color-2); }
+  #method .method__petal:nth-child(3) { border-radius: 0 0 100% 0; transform-origin: 100% 0; background: var(--color-2); }
+  #method .method__petal:nth-child(4) { border-radius: 0 100% 0 0; transform-origin: 0 100%; }
+  #method .method__tile--arrow { grid-area: arrow; display: flex; flex-direction: column; justify-content: space-between; padding: clamp(1rem, 2vw, 1.5rem); background: var(--color-4); color: var(--color-5); text-decoration: none; }
+  #method .method__arrow { width: 62%; aspect-ratio: 1; color: var(--color-2); }
+  #method .method__arrow path { fill: none; stroke: currentColor; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+  #method .method__tile--arrow .m-text-2 { align-self: flex-end; }
+  #method .method__tile--socket { grid-area: socket; display: grid; place-items: center; background: var(--color-2); color: var(--color-1); }
+  #method .method__socket { position: relative; width: 70%; aspect-ratio: 1; }
+  #method .method__ring { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+  #method .method__ring circle { fill: none; stroke: var(--color-1); stroke-width: 2; }
+  #method .method__socket-cap { position: absolute; left: clamp(1rem, 2vw, 1.5rem); bottom: clamp(1rem, 2vw, 1.5rem); }
+  #method .method__tile--text { grid-area: text; display: flex; flex-direction: column; justify-content: space-between; gap: 2rem; padding: clamp(1.5rem, 3vw, 2.75rem); color: var(--color-5); isolation: isolate; }
+  #method .method__fill { position: absolute; inset: 0; z-index: -1; background: var(--color-4); }
+  #method .method__title { color: var(--color-2); font-size: clamp(3rem, 6.4cqi, 6.25rem); }
+  #method .method__copy { max-width: 40ch; }
+  #method .method__tile--rings { grid-area: rings; display: grid; place-items: center; background: var(--color-3); }
+  #method .method__rings { width: 82%; height: auto; overflow: visible; }
+  #method .method__rings circle { fill: none; stroke: var(--color-1); stroke-width: 2.5; }
+  #method .method__tile--photo { grid-area: photo; background: var(--color-2); }
+  #method .method__tile--photo img { width: 100%; height: 100%; object-fit: cover; }
+  #method .method__tile--plus { grid-area: plus; display: grid; grid-template-columns: repeat(3, 1fr); place-items: center; padding: 14%; background: var(--color-3); }
+  #method .method__plus { width: 70%; aspect-ratio: 1; }
+  #method .method__plus path { stroke: var(--color-1); stroke-width: 5; stroke-linecap: round; }
+  #method .method__tile--halves { grid-area: halves; display: grid; grid-template-rows: 1fr 1fr; justify-items: center; background: var(--color-1); }
+  #method .method__half { width: 100%; height: 100%; background: var(--color-2); }
+  #method .method__half:first-child { border-radius: 0 0 50% 50% / 0 0 100% 100%; }
+  #method .method__half:last-child { border-radius: 50% 50% 0 0 / 100% 100% 0 0; }
+  #method .method__tile--stars { grid-area: stars; display: grid; grid-template-columns: 1fr 1fr; place-items: center; padding: 16%; background: var(--color-2); color: var(--color-4); font-size: clamp(1.75rem, 4cqi, 3.5rem); }
+  @media (max-width: 1000px) {
+    #method .method__grid { grid-template-columns: repeat(4, 1fr); grid-auto-rows: minmax(calc(100cqi / 4), auto); grid-template-areas:
+      "socket socket petals arrow"
+      "socket socket rings rings"
+      "text text text text"
+      "photo photo photo photo"
+      "plus halves stars stars"; }
+    #method .method__tile--text { min-height: 60cqi; }
+    #method .method__title { font-size: clamp(3rem, 11cqi, 6rem); }
+  }
+  @media (max-width: 600px) {
+    #method .method__grid { grid-template-columns: 1fr 1fr; grid-auto-rows: minmax(50cqi, auto); grid-template-areas:
+      "socket socket"
+      "socket socket"
+      "petals arrow"
+      "text text"
+      "rings rings"
+      "photo photo"
+      "plus halves"
+      "stars stars"; }
+    #method .method__tile--text { min-height: 0; }
+    #method .method__title { font-size: clamp(2.75rem, 15cqi, 4.5rem); }
+    #method .method__tile--stars { grid-template-columns: repeat(4, 1fr); padding: 8% 10%; }
+  }
+  #method { padding-top: 4rem; }
+  #method .method__tile--text { justify-content: flex-start; gap: 1.5rem; }
+  #method .method__copy { margin-top: auto; }
+  #method .method__tile--text .m-btn { align-self: flex-start; background: var(--color-5); color: var(--color-1); }
+  #method .method__socket::after { content: ""; position: absolute; inset: 22%; border-radius: 50%; background: var(--color-3); }
+  @media (max-width: 600px) {
+    #method .method__grid { grid-template-areas: "text text" "socket socket" "socket socket" "petals arrow" "rings rings" "photo photo" "plus halves" "stars stars"; }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    #method .method__tile { animation: rw-tile .8s cubic-bezier(.2, .8, .2, 1) backwards; }
+    #method .method__tile:nth-child(2) { animation-delay: .06s; }
+    #method .method__tile:nth-child(3) { animation-delay: .12s; }
+    #method .method__tile:nth-child(4) { animation-delay: .18s; }
+    #method .method__tile:nth-child(5) { animation-delay: .24s; }
+    #method .method__tile:nth-child(6) { animation-delay: .3s; }
+    #method .method__tile:nth-child(7) { animation-delay: .36s; }
+    #method .method__tile:nth-child(8) { animation-delay: .42s; }
+    #method .method__tile:nth-child(9) { animation-delay: .48s; }
+    #method .method__petal { --r: -90deg; animation: rw-petal .7s .2s cubic-bezier(.2, .8, .2, 1) backwards; }
+    #method .method__petal:nth-child(2), #method .method__petal:nth-child(3) { --r: 90deg; }
+    #method .method__socket::after { animation: rw-pop-dot .75s 1s cubic-bezier(.3, 1.6, .5, 1) backwards, rw-drift 5.2s 1.75s ease-in-out infinite; }
+    #method .method__ring circle { stroke-dasharray: 310; animation: rw-draw 1.1s .3s cubic-bezier(.6, 0, .2, 1) backwards; }
+    #method .method__fill { animation: rw-fill .8s .25s cubic-bezier(.6, 0, .2, 1) backwards; }
+    #method .method__tile--text > :not(.method__fill) { animation: rw-up .8s .45s cubic-bezier(.2, .8, .2, 1) backwards; }
+    #method .method__tile--text > .method__copy { animation-delay: .55s; }
+    #method .method__tile--text > .m-btn { animation-delay: .65s; }
+    #method .method__plus { animation: rw-turn .6s .5s cubic-bezier(.2, .8, .2, 1) backwards; }
+    #method .method__half:first-child { animation: rw-half .8s .5s cubic-bezier(.2, .8, .2, 1) backwards; }
+    #method .method__half:last-child { --y: 100%; animation: rw-half .8s .5s cubic-bezier(.2, .8, .2, 1) backwards; }
+    #method .method__tile--stars .m-spark { animation: rw-pop .6s .6s cubic-bezier(.3, 1.4, .5, 1) backwards; }
+  }
+  @keyframes rw-tile { from { opacity: 0; scale: .94; } }
+  @keyframes rw-petal { from { rotate: var(--r); scale: .2; } }
+  @keyframes rw-draw { from { stroke-dashoffset: 310; } }
+  @keyframes rw-fill { from { clip-path: inset(100% 0 0 0); } }
+  @keyframes rw-up { from { translate: 0 1.5rem; opacity: 0; } }
+  @keyframes rw-turn { from { rotate: 45deg; scale: .4; } }
+  @keyframes rw-half { from { translate: 0 var(--y, -100%); } }
+  @keyframes rw-pop { from { rotate: -90deg; scale: 0; } }
+  @keyframes rw-pop-dot { from { scale: 0; } }
+  @keyframes rw-drift { 0%, 100% { translate: -16px 0; } 25% { translate: 0 -10px; } 50% { translate: 16px 0; } 75% { translate: 0 10px; } }
+}

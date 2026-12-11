@@ -1,0 +1,40 @@
+/* scene:method: from the HTML version's <style data-8b-part="scene:method"> block */
+@layer template.scenes {
+[data-8b-live] #method .method__tile.is-late:not(.method__tile--photo) { view-timeline: --method-tile block; view-timeline-inset: 0; }
+[data-8b-live] #method .is-late .method__petal, [data-8b-live] #method .is-late .method__arrow path, [data-8b-live] #method .is-late .method__ring circle, [data-8b-live] #method .is-late .method__fill, [data-8b-live] #method .is-late .method__rings circle, [data-8b-live] #method .is-late .method__plus, [data-8b-live] #method .is-late .method__half, [data-8b-live] #method .is-late .m-spark { animation-timeline: --method-tile; animation-range: cover 5vh cover 55vh; animation-duration: auto; animation-delay: 0s; animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); animation-fill-mode: both; }
+[data-8b-live] #method .is-late .method__petal { animation-name: method-petal; --method-r: -90deg; }
+[data-8b-live] #method .is-late .method__petal:nth-child(2), [data-8b-live] #method .is-late .method__petal:nth-child(3) { --method-r: 90deg; }
+[data-8b-live] #method .is-late .method__petal, [data-8b-live] #method .is-late .m-spark { animation-range: cover 5vh cover 40.7143vh; }
+[data-8b-live] #method .is-late .method__petal:nth-child(2), [data-8b-live] #method .is-late .m-spark:nth-child(2) { animation-range: cover 9.7619vh cover 45.4762vh; }
+[data-8b-live] #method .is-late .method__petal:nth-child(3), [data-8b-live] #method .is-late .m-spark:nth-child(3) { animation-range: cover 14.5238vh cover 50.2381vh; }
+[data-8b-live] #method .is-late .method__petal:nth-child(4), [data-8b-live] #method .is-late .m-spark:nth-child(4) { animation-range: cover 19.2857vh cover 55vh; }
+[data-8b-live] #method .is-late .method__arrow .method__arrow-line { stroke-dasharray: 117.966 117.966; animation-name: method-arrow-line; animation-range: cover 5vh cover 38.3333vh; }
+[data-8b-live] #method .is-late .method__arrow .method__arrow-head { stroke-dasharray: 86 86; animation-name: method-arrow-head; animation-range: cover 21.6667vh cover 55vh; }
+[data-8b-live] #method .is-late .method__ring circle { stroke-dasharray: 309.876 309.876; transform-box: fill-box; transform-origin: 50% 50%; animation-name: method-ring; }
+[data-8b-live] #method .is-late .method__fill { animation-name: method-fill; animation-timing-function: cubic-bezier(0.65, 0, 0.35, 1); }
+[data-8b-live] #method .is-late .method__rings circle { animation-name: method-rings; --method-x: 114px; }
+[data-8b-live] #method .is-late .method__rings circle:nth-of-type(2) { --method-x: 38px; }
+[data-8b-live] #method .is-late .method__rings circle:nth-of-type(3) { --method-x: -38px; }
+[data-8b-live] #method .is-late .method__rings circle:nth-of-type(4) { --method-x: -114px; }
+[data-8b-live] #method .is-late .method__plus { animation-name: method-plus; }
+[data-8b-live] #method .is-late .method__plus:nth-of-type(1) { animation-range: cover 5vh cover 38.3333vh; }
+[data-8b-live] #method .is-late .method__plus:nth-of-type(2) { animation-range: cover 8.3333vh cover 41.6667vh; }
+[data-8b-live] #method .is-late .method__plus:nth-of-type(3) { animation-range: cover 11.6667vh cover 45vh; }
+[data-8b-live] #method .is-late .method__plus:nth-of-type(4) { animation-range: cover 15vh cover 48.3333vh; }
+[data-8b-live] #method .is-late .method__plus:nth-of-type(5) { animation-range: cover 18.3333vh cover 51.6667vh; }
+[data-8b-live] #method .is-late .method__plus:nth-of-type(6) { animation-range: cover 21.6667vh cover 55vh; }
+[data-8b-live] #method .is-late .method__half { animation-name: method-half; --method-y: -100%; }
+[data-8b-live] #method .is-late .method__half:last-child { --method-y: 100%; }
+[data-8b-live] #method .is-late .m-spark { animation-name: method-spark; }
+[data-8b-live] #method .method__tile--photo.is-late { animation-name: method-photo; animation-timeline: view(); animation-range: cover 5vh cover 55vh; animation-duration: auto; animation-delay: 0s; animation-timing-function: cubic-bezier(0.65, 0, 0.35, 1); animation-fill-mode: both; }
+@keyframes method-petal { 0% { rotate: var(--method-r); scale: 0.2; } 100% { rotate: 0deg; scale: 1; } }
+@keyframes method-arrow-line { 0% { stroke-dashoffset: 117.966px; } 100% { stroke-dashoffset: 0px; } }
+@keyframes method-arrow-head { 0% { stroke-dashoffset: 86px; } 100% { stroke-dashoffset: 0px; } }
+@keyframes method-ring { 0% { stroke-dashoffset: 309.876px; rotate: -90deg; } 100% { stroke-dashoffset: 0px; rotate: 0deg; } }
+@keyframes method-fill { 0% { clip-path: inset(100% 0% 0% 0%); } 100% { clip-path: inset(0% 0% 0% 0%); } }
+@keyframes method-rings { 0% { translate: var(--method-x) 0px; } 100% { translate: 0px 0px; } }
+@keyframes method-plus { 0% { rotate: 45deg; scale: 0.4; } 100% { rotate: 0deg; scale: 1; } }
+@keyframes method-half { 0% { translate: 0px var(--method-y); } 100% { translate: 0px 0px; } }
+@keyframes method-spark { 0% { rotate: -90deg; scale: 0; } 100% { rotate: 0deg; scale: 1; } }
+@keyframes method-photo { 0% { clip-path: circle(14% at 50% 50%); } 99.998% { clip-path: circle(75% at 50% 50%); } 100% { clip-path: none; } }
+}

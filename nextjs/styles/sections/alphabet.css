@@ -1,0 +1,23 @@
+/* section:alphabet: from the HTML version's <style data-8b-part="section:alphabet"> block */
+@layer template.sections {
+  #alphabet { padding: var(--space-2) var(--space-1); container-type: inline-size; }
+  #alphabet .alphabet__head { display: grid; grid-template-columns: 1.2fr 1fr; align-items: end; gap: 1.5rem 3rem; margin-bottom: clamp(2.5rem, 5vw, 4rem); }
+  #alphabet .alphabet__head .m-text { max-width: 42ch; justify-self: end; }
+  #alphabet .alphabet__body { display: grid; grid-template-columns: 1.1fr 1fr; align-items: start; gap: 2rem clamp(2rem, 5vw, 5rem); }
+  #alphabet .alphabet__wall { position: sticky; top: 5rem; z-index: 1; display: grid; grid-template-columns: repeat(7, 1fr); border-top: 1px solid var(--color-2); border-left: 1px solid var(--color-2); background: var(--color-1); font-size: calc((100cqi - 4rem) * 1.1 / 2.1 / 7 / .8); line-height: 1; }
+  #alphabet .alphabet__g { position: relative; display: grid; place-items: center; padding: .1em 0 .14em; border-right: 1px solid var(--color-2); border-bottom: 1px solid var(--color-2); isolation: isolate; }
+  #alphabet .alphabet__g::before { content: ""; position: absolute; z-index: -1; left: 50%; top: 50%; width: .74em; aspect-ratio: 1; margin: -.37em 0 0 -.37em; border-radius: 50%; background: var(--color-3); transform: scale(0); }
+  #alphabet .alphabet__list { display: grid; }
+  #alphabet .alphabet__entry { display: grid; grid-template-columns: 3.25rem 1fr; gap: .25rem 1rem; padding: 1.25rem 0 1.4rem; border-bottom: 1px solid var(--color-2); }
+  #alphabet .alphabet__entry:first-child { padding-top: 0; }
+  #alphabet .alphabet__entry dt { display: contents; }
+  #alphabet .alphabet__letter { grid-row: span 2; display: grid; place-items: center; width: 3.25rem; aspect-ratio: 1; border-radius: 50%; background: var(--color-3); color: var(--color-5); font-family: var(--font-1); font-size: 2rem; font-weight: 500; font-stretch: 50%; font-variation-settings: "opsz" 144; line-height: 1; transition: background-color .3s; }
+  #alphabet .alphabet__entry dd { grid-column: 2; max-width: 46ch; }
+  @media (max-width: 800px) {
+    #alphabet .alphabet__head { grid-template-columns: 1fr; }
+    #alphabet .alphabet__head .m-text { justify-self: start; }
+    #alphabet .alphabet__body { display: block; }
+    #alphabet .alphabet__wall { top: 4.5rem; margin-bottom: 2rem; font-size: calc(100cqi / 7 / .92); }
+    #alphabet .alphabet__entry:first-child { padding-top: 1.25rem; }
+  }
+}

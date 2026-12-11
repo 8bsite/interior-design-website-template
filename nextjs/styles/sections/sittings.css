@@ -1,0 +1,26 @@
+/* section:sittings: from the HTML version's <style data-8b-part="section:sittings"> block */
+@layer template.sections {
+  #sittings { position: relative; padding: var(--space-2) var(--space-1); background: var(--color-2); color: var(--color-1); }
+  #sittings :focus-visible { outline-color: var(--color-4); }
+  #sittings .sittings__head { display: grid; grid-template-columns: 1.2fr 1fr; align-items: end; gap: 1.5rem 3rem; }
+  #sittings .sittings__head .m-text { max-width: 40ch; justify-self: end; }
+  #sittings .sittings__chain { width: 100%; height: auto; margin: clamp(2.5rem, 6vw, 5rem) 0 clamp(2rem, 4vw, 3.5rem); overflow: visible; }
+  #sittings .sittings__ring .sittings__line { fill: none; stroke-width: 3; }
+  #sittings .sittings__ring .sittings__pip { fill: var(--color-3); }
+  #sittings .sittings__slide:nth-child(1) .sittings__line { stroke: var(--color-4); }
+  #sittings .sittings__slide:nth-child(2) .sittings__line { stroke: var(--color-3); }
+  #sittings .sittings__slide:nth-child(3) .sittings__line { stroke: var(--color-1); }
+  #sittings .sittings__slide:nth-child(4) .sittings__line { stroke: var(--color-4); }
+  #sittings .sittings__slide:nth-child(2) .sittings__pip { fill: var(--color-4); }
+  #sittings .sittings__steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem clamp(1.25rem, 2.5vw, 2.5rem); }
+  #sittings .sittings__step { display: grid; gap: .75rem; align-content: start; padding-top: 1.25rem; border-top: 1px solid var(--color-1); }
+  #sittings .sittings__step .m-text { font-size: .95rem; }
+  @media (max-width: 900px) {
+    #sittings .sittings__head { grid-template-columns: 1fr; }
+    #sittings .sittings__head .m-text { justify-self: start; }
+    #sittings .sittings__steps { grid-template-columns: 1fr 1fr; }
+  }
+  @media (max-width: 520px) {
+    #sittings .sittings__steps { grid-template-columns: 1fr; gap: 1.5rem; }
+  }
+}

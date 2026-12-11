@@ -1,0 +1,21 @@
+/* section:light: from the HTML version's <style data-8b-part="section:light"> block */
+@layer template.sections {
+  #light { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 3rem clamp(2rem, 6vw, 6rem); align-items: center; padding: var(--space-2) var(--space-1); }
+  #light .light__text { display: grid; gap: 1.5rem; align-content: start; }
+  #light .light__text > .m-text { max-width: 40ch; }
+  #light .light__hours { display: grid; margin-top: 1rem; border-top: 1px solid var(--color-2); }
+  #light .light__hour { position: relative; display: grid; grid-template-columns: 8.5rem 1fr; align-items: baseline; gap: 1rem; padding: 1rem 0 1.1rem; border-bottom: 1px solid var(--color-2); }
+  #light .light__hour::before { content: ""; position: absolute; left: -1.6rem; top: 50%; width: .7rem; aspect-ratio: 1; margin-top: -.35rem; border-radius: 50%; background: var(--color-3); transform: scale(0); transition: transform .4s cubic-bezier(.3, 1.5, .5, 1); }
+  #light .light__when { font-size: clamp(1.7rem, 2.4vw, 2.2rem); }
+  #light .light__wall { position: relative; aspect-ratio: 4 / 5; overflow: hidden; background: var(--color-2); isolation: isolate; }
+  #light .light__window { position: absolute; left: 50%; top: 8%; width: 30%; aspect-ratio: 1 / 1.7; margin-left: -15%; border: 1.5px solid color-mix(in srgb, var(--color-1) 55%, transparent); border-radius: 50% 50% 0 0 / 30% 30% 0 0; }
+  #light .light__sun { position: absolute; left: 50%; top: 34%; width: 36%; aspect-ratio: 1 / 1.6; margin-left: -18%; border-radius: 50% 50% 0 0 / 30% 30% 0 0; background: linear-gradient(color-mix(in srgb, var(--color-1) 88%, transparent), color-mix(in srgb, var(--color-1) 30%, transparent)); transform-origin: 50% 100%; }
+  #light .light__floor { position: absolute; inset: 82% 0 0; background: color-mix(in oklab, var(--color-2) 70%, var(--color-5)); }
+  #light .light__lamp { position: absolute; right: 14%; top: 56%; width: 18%; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(circle, var(--color-4) 0 34%, color-mix(in srgb, var(--color-4) 40%, transparent) 35%, transparent 70%); transform: scale(0); }
+  @media (max-width: 860px) {
+    #light { grid-template-columns: 1fr; }
+    #light .light__wall { order: -1; aspect-ratio: 1; }
+    #light .light__hour { grid-template-columns: 6.5rem 1fr; }
+    #light .light__hour::before { left: auto; right: 0; }
+  }
+}

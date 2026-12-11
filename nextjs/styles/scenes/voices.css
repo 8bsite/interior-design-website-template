@@ -1,0 +1,17 @@
+/* scene:voices: from the HTML version's <style data-8b-part="scene:voices"> block */
+@layer template.scenes {
+[data-8b-live] #voices { view-timeline: --voices-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #voices .voices__badge, [data-8b-live] #voices .voices__rings, [data-8b-live] #voices .voices__cards > figure:is(:nth-of-type(1), :nth-of-type(3)) > .voices__shape, [data-8b-live] #voices .voices__w1, [data-8b-live] #voices .voices__w2 { animation-timeline: --voices-t1; animation-fill-mode: both; transform: none; }
+[data-8b-live] #voices .voices__badge, [data-8b-live] #voices .voices__rings, [data-8b-live] #voices .voices__cards > figure:is(:nth-of-type(1), :nth-of-type(3)) > .voices__shape { animation-range: cover 0% cover 75vh; animation-timing-function: cubic-bezier(0.3333, 0.6667, 0.6667, 1); }
+[data-8b-live] #voices .voices__badge { animation-name: voices-p-voices-badge-rotate; }
+[data-8b-live] #voices .voices__rings { animation-name: voices-svg-voices-rings-rotate; transform-origin: 50% 50%; }
+[data-8b-live] #voices .voices__cards > figure:is(:nth-of-type(1), :nth-of-type(3)) > .voices__shape { animation-name: voices-svg-voices-shape-rotate; transform-origin: 50% 50%; }
+[data-8b-live] #voices .voices__w1, [data-8b-live] #voices .voices__w2 { animation-range: cover calc(100% - 85vh) cover calc(100% - 25vh); animation-timing-function: cubic-bezier(0.3333, 0, 0.6667, 0); }
+[data-8b-live] #voices .voices__w1 { animation-name: voices-span-voices-w1-translate; }
+[data-8b-live] #voices .voices__w2 { animation-name: voices-span-voices-w2-translate; }
+@keyframes voices-p-voices-badge-rotate { 0% { rotate: -40deg; } 100% { rotate: 0deg; } }
+@keyframes voices-svg-voices-rings-rotate { 0% { rotate: -180deg; } 100% { rotate: 0deg; } }
+@keyframes voices-svg-voices-shape-rotate { 0% { rotate: -135deg; } 100% { rotate: 0deg; } }
+@keyframes voices-span-voices-w1-translate { 0% { translate: 0px 0px; } 100% { translate: -112% 0px; } }
+@keyframes voices-span-voices-w2-translate { 0% { translate: 0px 0px; } 100% { translate: 112% 0px; } }
+}

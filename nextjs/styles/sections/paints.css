@@ -1,0 +1,38 @@
+/* section:paints: from the HTML version's <style data-8b-part="section:paints"> block */
+@layer template.sections {
+  #paints { position: relative; padding: var(--space-2) var(--space-1); }
+  #paints .paints__head { display: grid; grid-template-columns: 1.2fr 1fr; align-items: end; gap: 1.5rem 3rem; margin-bottom: clamp(2.5rem, 5vw, 4rem); }
+  #paints .paints__head .m-text { max-width: 42ch; justify-self: end; }
+  #paints .paints__deck { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(.75rem, 1.5vw, 1.25rem); }
+  #paints .paints__card { position: relative; display: grid; grid-template-columns: 5.5rem 1fr; min-height: 27rem; overflow: hidden; }
+  #paints .paints__spine { display: flex; align-items: flex-end; justify-content: center; padding: 1.5rem 0; border-right: 1px solid currentColor; }
+  #paints .paints__name { writing-mode: sideways-lr; font-size: clamp(2.6rem, 4vw, 3.6rem); line-height: 1; white-space: nowrap; }
+  #paints .paints__body { display: grid; grid-template-rows: 1fr auto auto; gap: .9rem; padding: clamp(1.25rem, 2.2vw, 2rem); }
+  #paints .paints__mark { width: min(62%, 15rem); height: auto; justify-self: end; align-self: start; overflow: visible; }
+  #paints .paints__body .m-text { max-width: 36ch; }
+  #paints .paints__card--pervenche { background: var(--color-2); color: var(--color-1); }
+  #paints .paints__card--pervenche .paints__mark { color: var(--color-3); }
+  #paints .paints__card--bonbon { background: var(--color-3); color: var(--color-5); }
+  #paints .paints__card--bonbon .paints__mark { color: var(--color-2); }
+  #paints .paints__card--citron { background: var(--color-4); color: var(--color-5); }
+  #paints .paints__card--citron .paints__mark { color: var(--color-2); }
+  #paints .paints__card--lilas { background: color-mix(in oklab, var(--color-2) 40%, var(--color-3)); color: var(--color-5); }
+  #paints .paints__card--lilas .paints__mark { color: var(--color-1); }
+  #paints .paints__card--craie { background: var(--color-1); color: var(--color-2); border: 1.5px solid var(--color-2); }
+  #paints .paints__card--craie .paints__mark { color: var(--color-3); }
+  #paints .paints__card--encre { background: var(--color-5); color: var(--color-1); }
+  #paints .paints__card--encre .paints__mark { color: var(--color-4); }
+  #paints .paints__card--pervenche :focus-visible, #paints .paints__card--encre :focus-visible { outline-color: var(--color-4); }
+  @media (max-width: 900px) {
+    #paints .paints__head { grid-template-columns: 1fr; }
+    #paints .paints__head .m-text { justify-self: start; }
+    #paints .paints__deck { grid-template-columns: 1fr 1fr; }
+  }
+  @media (max-width: 600px) {
+    #paints .paints__deck { grid-template-columns: 1fr; }
+    #paints .paints__card { grid-template-columns: 1fr; grid-template-rows: auto 1fr; min-height: 19rem; }
+    #paints .paints__spine { justify-content: flex-start; align-items: center; min-height: 3.5rem; padding: 0 1.25rem; border-right: 0; border-bottom: 1px solid currentColor; }
+    #paints .paints__name { writing-mode: horizontal-tb; font-size: 2.2rem; }
+    #paints .paints__mark { width: 7.5rem; }
+  }
+}

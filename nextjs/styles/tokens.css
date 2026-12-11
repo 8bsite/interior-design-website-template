@@ -1,0 +1,15 @@
+/* tokens: from the HTML version's <style data-8b-part="tokens"> block */
+@layer template.tokens {
+:root {
+  --color-1: #f6f6f9;
+  --color-2: #5767c2;
+  --color-3: #fbb3c9;
+  --color-4: #dde833;
+  --color-5: #242b68;
+  --font-1: "Roboto Serif", "Roboto Serif Fallback", Georgia, serif;
+  --font-2: "Google Sans", "Google Sans Fallback", Arial, sans-serif;
+  --radius-1: 999px;
+  --space-1: clamp(1rem, 3.2vw, 2.75rem);
+  --space-2: clamp(4.5rem, 10vw, 9rem);
+}
+}

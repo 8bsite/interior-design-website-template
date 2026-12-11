@@ -27,7 +27,7 @@ Then fill in the angle brackets and give your agent this prompt:
 Read AGENTS.md, then edit index.html. Make this the site for <my interior studio: city, what I design, projects with town and year, packages with fixed prices, paints or palette, how a job runs in steps, opening hours, address, how clients reach me>. Replace the studio name, prices, project names, quotes and contacts first. Motion is CSS scroll-driven animation with the inline kit: keep the gate script, section ids, data-8b-section and data-8b-motion, four sittings and six paint cards; add no library. Never invent prices, hours, reviews or contacts; ask me.
 ```
 
-An interior design website template for Claude Code needs the studio's own facts first: city, projects, the four prices, paints, hours, address and contacts. Hand index.html and AGENTS.md to [Claude Code in a terminal](https://8b.com/templates/for-claude-code/), Cursor or Codex and vibe code the rest. The demo's euro prices, quotes and project names are invented, so replace every one. The giant contact word needs its --len value, and its rising letters and the pink dot's hops are set in CSS for that word.
+An interior design website template for Claude Code needs the studio's own facts first: city, projects, the four prices, paints, hours, address and contacts. Hand index.html and AGENTS.md to Claude Code in a terminal, Cursor or Codex and vibe code the rest, as described for [free website templates for Claude Code](https://8b.com/templates/for-claude-code/). The demo's euro prices, quotes and project names are invented, so replace every one. The giant contact word needs its --len value, and its rising letters and the pink dot's hops are set in CSS for that word.
 
 No agent? Click **[Use this template](https://github.com/new?template_name=interior-design-website-template&template_owner=8bsite)**, edit `index.html` on GitHub and turn on **Settings > Pages**.
 
@@ -59,10 +59,10 @@ No agent? Click **[Use this template](https://github.com/new?template_name=inter
 ## Questions
 
 **Where can I find free interior design website templates like this one?**  
-This one is free: a single index.html under the MIT licence, with AGENTS.md. [The scroll motion here](https://8b.com/templates/animated/) is CSS, so the page loads no JavaScript library and no script from a CDN, only fonts from Google Fonts. The seven photos come from Unsplash and are credited in CREDITS.md. Replace them with your own work.
+This one is free: a single index.html under the MIT licence, with AGENTS.md. The scroll motion in this [animated website design](https://8b.com/templates/animated/) is CSS, so the page loads no JavaScript library and no script from a CDN, only fonts from Google Fonts. The seven photos come from Unsplash and are credited in CREDITS.md. Replace them with your own work.
 
 **Does the contact form send anything?**  
-No. As shipped it checks the required fields and shows a thank-you line, but nothing leaves the page. Connect a service such as Formspree or Netlify Forms, or your own endpoint, and replace the demo email and phone, which are placeholders.
+No. As shipped it checks the required fields and shows a thank-you line, but nothing leaves the page. Connect a service such as Formspree or Netlify Forms, or your own endpoint, and replace the demo email and phone, which are placeholders. A Next.js copy of the site stores the DESIGN.md palette and typefaces as [design tokens in Tailwind](https://8b.com/templates/tailwind-design-system/), in tokens.css and the theme file.
 
 **Can I get a site like this without editing code?**  
 Yes, in a different way. [8B's AI website builder](https://8b.com/) designs a new site from a sentence, and designing and restyling are free. Publishing with hosting and SSL, full HTML export and AI edits in chat are on Pro at $9 a month billed yearly. It also runs inside Claude and ChatGPT. It does not produce this template.
@@ -75,6 +75,15 @@ Choose this as an interior design web template when you sell a method and fixed 
 
 - Replace what is marked `data-8b-placeholder` (social preview image, favicon, form, email, phone, social) and the invented demo facts; [AGENTS.md](AGENTS.md) lists them.
 - The form sends nothing yet: connect it to Formspree or Netlify Forms, or remove it.
+
+## Next.js version
+
+The same page as a Next.js 16 project (React 19, TypeScript, Tailwind CSS v4 set up, static export) is in [`nextjs/`](nextjs/), with its own README.md and AGENTS.md:
+
+```bash
+npx degit 8bsite/interior-design-website-template/nextjs my-site
+cd my-site && npm install && npm run dev
+```
 
 ## Tech
 

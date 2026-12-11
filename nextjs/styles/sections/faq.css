@@ -1,0 +1,26 @@
+/* section:faq: from the HTML version's <style data-8b-part="section:faq"> block */
+@layer template.sections {
+  #faq { position: relative; display: grid; grid-template-columns: 1fr 1.65fr; gap: 3rem clamp(2rem, 6vw, 6.5rem); padding: var(--space-2) var(--space-1); }
+  #faq .faq__head { display: grid; gap: 1.25rem; align-content: start; justify-items: start; }
+  #faq .faq__head .m-text { max-width: 30ch; }
+  #faq .faq__head .m-spark { width: 3rem; color: var(--color-3); }
+  #faq .faq__item { position: relative; }
+  #faq .faq__item:last-child { border-bottom: 1px solid var(--color-2); }
+  #faq .faq__rule { position: absolute; inset: 0 0 auto; height: 1px; background: var(--color-2); }
+  #faq .faq__q { position: relative; display: flex; justify-content: space-between; align-items: center; gap: 1.5rem; padding: 1.5rem 0; cursor: pointer; list-style: none; }
+  #faq .faq__q::-webkit-details-marker { display: none; }
+  #faq .faq__q .m-text-6 { font-size: clamp(1.75rem, 2.8vw, 2.5rem); }
+  #faq .faq__icon { flex: none; display: grid; place-items: center; width: 2.75rem; aspect-ratio: 1; border: 1.5px solid currentColor; border-radius: 50%; transition: transform .5s cubic-bezier(.3, 1.4, .5, 1), background-color .3s, border-color .3s; }
+  #faq .faq__icon svg { width: 44%; height: auto; }
+  #faq .faq__icon path { stroke: currentColor; stroke-width: 2.5; stroke-linecap: round; }
+  #faq .faq__item[open] .faq__icon { transform: rotate(45deg); background: var(--color-3); border-color: var(--color-3); color: var(--color-5); }
+  @media (hover: hover) {
+    #faq .faq__q:hover .faq__icon { transform: rotate(90deg); }
+    #faq .faq__item[open] .faq__q:hover .faq__icon { transform: rotate(135deg); }
+  }
+  #faq .faq__a { max-width: 60ch; padding: 0 4rem 1.75rem 0; }
+  @media (max-width: 860px) {
+    #faq { grid-template-columns: 1fr; }
+    #faq .faq__a { padding-right: 0; }
+  }
+}

@@ -1,0 +1,35 @@
+/* section:voices: from the HTML version's <style data-8b-part="section:voices"> block */
+@layer template.sections {
+  #voices { position: relative; z-index: 1; background: var(--color-2); color: var(--color-1); padding-top: var(--space-2); overflow: clip; container-type: inline-size; }
+  #voices :focus-visible { outline-color: var(--color-4); }
+  #voices .voices__top { display: flex; justify-content: space-between; align-items: end; gap: 2rem; padding: 0 var(--space-1); }
+  #voices .voices__badges { display: flex; align-items: center; gap: 1rem; }
+  #voices .voices__rings { width: 7.5rem; height: auto; overflow: visible; }
+  #voices .voices__rings circle { fill: none; stroke-width: 2.5; }
+  #voices .voices__rings circle:nth-child(1) { stroke: var(--color-4); }
+  #voices .voices__rings circle:nth-child(2) { stroke: var(--color-3); }
+  #voices .voices__cards { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: clamp(1rem, 2vw, 1.75rem); align-items: start; padding: clamp(2.5rem, 5vw, 4.5rem) var(--space-1) clamp(3.5rem, 8vw, 7rem); }
+  #voices .voices__card { position: relative; display: grid; gap: 1.75rem; }
+  #voices .voices__card:nth-child(2) { margin-top: clamp(2rem, 6vw, 5rem); }
+  #voices .voices__card:nth-child(3) { margin-top: clamp(1rem, 2.5vw, 2rem); }
+  #voices .voices__quote { font-size: clamp(1.6rem, 2.3vw, 2.15rem); line-height: 1.08; }
+  #voices .voices__card:first-child .voices__quote { font-size: clamp(1.9rem, 3vw, 2.75rem); }
+  #voices .voices__who { display: grid; gap: .2rem; }
+  #voices .voices__shape { position: absolute; width: clamp(3.5rem, 6vw, 5rem); height: auto; overflow: visible; pointer-events: none; }
+  #voices .voices__shape path { fill: none; stroke-width: 3; }
+  #voices .voices__card:first-child .voices__shape { left: -1.4rem; top: -1.6rem; }
+  #voices .voices__card:first-child .voices__shape path { stroke: var(--color-4); }
+  #voices .voices__card:nth-child(3) .voices__shape { right: -1.2rem; bottom: -1.5rem; }
+  #voices .voices__card:nth-child(3) .voices__shape path { stroke: var(--color-3); }
+  #voices .voices__word { display: flex; justify-content: space-between; gap: .2em; padding: 0 var(--space-1); }
+  #voices .voices__word span { display: block; }
+  @media (max-width: 860px) {
+    #voices .voices__top { flex-direction: column; align-items: flex-start; }
+    #voices .voices__cards { grid-template-columns: 1fr; gap: 2.25rem; }
+    #voices .voices__card:nth-child(n) { margin-top: 0; }
+    #voices .voices__card:nth-child(2) { margin-left: 12%; }
+    #voices .voices__card:nth-child(3) { margin-right: 8%; }
+    #voices .voices__word { flex-direction: column; gap: 0; font-size: min(22rem, (100cqi - 2 * var(--space-1)) / (var(--len) * .45) * 1.72); }
+    #voices .voices__w2 { align-self: flex-end; }
+  }
+}

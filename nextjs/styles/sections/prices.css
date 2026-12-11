@@ -1,0 +1,19 @@
+/* section:prices: from the HTML version's <style data-8b-part="section:prices"> block */
+@layer template.sections {
+  #prices { position: relative; overflow-x: clip; display: grid; grid-template-columns: minmax(16rem, 1fr) 2.1fr; gap: 3rem clamp(2rem, 5vw, 5.5rem); padding: clamp(3.5rem, 7vw, 6rem) var(--space-1) var(--space-2); background: var(--color-2); color: var(--color-1); }
+  #prices :focus-visible { outline-color: var(--color-4); }
+  #prices .prices__head { display: grid; gap: 1.5rem; align-content: start; justify-items: start; }
+  #prices .prices__head .m-text { max-width: 34ch; }
+  #prices .prices__head .m-text-3 { font-size: clamp(3rem, 5.4vw, 5.25rem); }
+  #prices .prices__row { position: relative; display: grid; grid-template-columns: 1fr auto auto; align-items: center; gap: .75rem clamp(1rem, 2vw, 1.75rem); padding: 1.6rem 0 1.85rem; }
+  #prices .prices__row:first-child { padding-top: 0; }
+  #prices .prices__row .m-rule { position: absolute; left: 0; right: 0; bottom: 0; }
+  #prices .prices__row:last-child .m-rule { display: none; }
+  #prices .prices__name { display: grid; gap: .5rem; }
+  #prices .prices__name .m-text { font-size: .9rem; max-width: 52ch; }
+  @media (max-width: 860px) {
+    #prices { grid-template-columns: 1fr; }
+    #prices .prices__row { grid-template-columns: 1fr auto; }
+    #prices .prices__name { grid-column: 1 / -1; }
+  }
+}

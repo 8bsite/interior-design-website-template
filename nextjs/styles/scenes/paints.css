@@ -1,0 +1,51 @@
+/* scene:paints: from the HTML version's <style data-8b-part="scene:paints"> block */
+@layer template.scenes {
+  @media (prefers-reduced-motion: no-preference) and (min-height: 560px) {
+    [data-8b-live] #paints .paints__track { height: calc(100svh + (var(--paints-n) - 1) * 55svh); }
+    [data-8b-live] #paints .paints__deck { --paints-spine: 5.5rem; position: sticky; top: 1.5rem; display: block; height: calc(100svh - 3rem); overflow: clip; }
+    [data-8b-live] #paints .paints__card { position: absolute; top: 0; bottom: 0; left: calc(var(--paints-i) * var(--paints-spine)); width: calc(100% - (var(--paints-n) - 1) * var(--paints-spine)); min-height: 0; will-change: transform; }
+    [data-8b-live] #paints .paints__name { font-size: clamp(3rem, 4.4vw, 4.4rem); }
+    [data-8b-live] #paints .paints__mark { width: min(46%, 21rem); }
+    [data-8b-live] #paints .paints__body { display: flex; flex-direction: column; justify-content: center; gap: 1.1rem; }
+    [data-8b-live] #paints .paints__mark { align-self: flex-end; margin-bottom: clamp(.5rem, 3svh, 2rem); }
+    [data-8b-live] #paints .paints__body .m-text { font-size: 1.1rem; }
+    @media (max-width: 600px) {
+      [data-8b-live] #paints .paints__deck { --paints-spine: 3.5rem; }
+      [data-8b-live] #paints .paints__card { left: 0; right: 0; width: auto; top: calc(var(--paints-i) * var(--paints-spine)); bottom: auto; height: calc(100% - (var(--paints-n) - 1) * var(--paints-spine)); }
+      [data-8b-live] #paints .paints__name { font-size: 2.2rem; }
+      [data-8b-live] #paints .paints__mark { width: 8rem; }
+      [data-8b-live] #paints .paints__body .m-text { font-size: 1rem; }
+    }
+  }
+}
+@layer template.scenes {
+@media (min-height: 560px) {
+[data-8b-live] #paints { --paints-n: 6; }
+[data-8b-live] #paints .paints__deck > .paints__card { --paints-i: calc(0 + var(--i) * 1); }
+[data-8b-live] { --ease-power2-inout: linear(0, 0.0001, 0.0005, 0.0017, 0.004, 0.0078, 0.0135, 0.0214, 0.032, 0.0456, 0.0625, 0.0832, 0.108, 0.1373, 0.1715, 0.2109, 0.256, 0.3071, 0.3645, 0.4287, 0.5, 0.5713, 0.6355, 0.6929, 0.744, 0.7891, 0.8285, 0.8627, 0.892, 0.9168, 0.9375, 0.9544, 0.968, 0.9786, 0.9865, 0.9922, 0.996, 0.9983, 0.9995, 0.9999, 1); }
+[data-8b-live] #paints .paints__track { view-timeline: --paints-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #paints .paints__deck > .paints__card > .paints__body > .paints__mark, [data-8b-live] #paints .paints__card--bonbon, [data-8b-live] #paints .paints__card--citron, [data-8b-live] #paints .paints__card--lilas, [data-8b-live] #paints .paints__card--craie, [data-8b-live] #paints .paints__card--encre { animation-timeline: --paints-t1; animation-timing-function: var(--ease-power2-inout); animation-fill-mode: both; transform: none; }
+[data-8b-live] #paints .paints__deck > .paints__card > .paints__body > .paints__mark { animation-name: paints-svg-paints-mark-rotate, paints-svg-paints-mark-scale; transform-origin: 50% 50%; }
+[data-8b-live] #paints .paints__card--pervenche > .paints__body > .paints__mark { animation-range: cover calc(100vh - 24px) cover calc(10.2564% + 79.4872vh - 19.1px); }
+[data-8b-live] #paints .paints__card--bonbon { animation-range: cover calc(5.9829% + 88.0342vh - 21.1px) cover calc(23.0769% + 53.8462vh - 12.9px); }
+[data-8b-live] #paints .paints__card--bonbon > .paints__body > .paints__mark { animation-range: cover calc(9.4017% + 81.1966vh - 19.5px) cover calc(24.7863% + 50.4274vh - 12.1px); }
+[data-8b-live] #paints .paints__card--citron { animation-range: cover calc(23.0769% + 53.8462vh - 12.9px) cover calc(40.1709% + 19.6581vh - 4.7px); }
+[data-8b-live] #paints .paints__card--citron > .paints__body > .paints__mark { animation-range: cover calc(26.4957% + 47.0085vh - 11.3px) cover calc(41.8803% + 16.2393vh - 3.9px); }
+[data-8b-live] #paints .paints__card--lilas { animation-range: cover calc(40.1709% + 19.6581vh - 4.7px) cover calc(57.265% - 14.5299vh + 3.5px); }
+[data-8b-live] #paints .paints__card--lilas > .paints__body > .paints__mark { animation-range: cover calc(43.5897% + 12.8205vh - 3.1px) cover calc(58.9744% - 17.9487vh + 4.3px); }
+[data-8b-live] #paints .paints__card--craie { animation-range: cover calc(57.265% - 14.5299vh + 3.5px) cover calc(74.359% - 48.7179vh + 11.7px); }
+[data-8b-live] #paints .paints__card--craie > .paints__body > .paints__mark { animation-range: cover calc(60.6838% - 21.3675vh + 5.1px) cover calc(76.0684% - 52.1368vh + 12.5px); }
+[data-8b-live] #paints .paints__card--encre { animation-range: cover calc(74.359% - 48.7179vh + 11.7px) cover calc(91.453% - 82.906vh + 19.9px); }
+[data-8b-live] #paints .paints__card--encre > .paints__body > .paints__mark { animation-range: cover calc(77.7778% - 55.5556vh + 13.3px) cover calc(93.1624% - 86.3248vh + 20.7px); }
+@media (min-width: 601px) {
+  [data-8b-live] #paints .paints__card--bonbon, [data-8b-live] #paints .paints__card--citron, [data-8b-live] #paints .paints__card--lilas, [data-8b-live] #paints .paints__card--craie, [data-8b-live] #paints .paints__card--encre { animation-name: paints-li-paints-card-translate-d; }
+}
+@media (max-width: 600px) {
+  [data-8b-live] #paints .paints__card--bonbon, [data-8b-live] #paints .paints__card--citron, [data-8b-live] #paints .paints__card--lilas, [data-8b-live] #paints .paints__card--craie, [data-8b-live] #paints .paints__card--encre { animation-name: paints-li-paints-card-translate-m; }
+}
+}
+@keyframes paints-svg-paints-mark-rotate { 0% { rotate: -120deg; } 100% { rotate: 0deg; } }
+@keyframes paints-svg-paints-mark-scale { 0% { scale: 0.35; } 100% { scale: 1; } }
+@keyframes paints-li-paints-card-translate-d { 0% { translate: calc(100% - var(--paints-spine)) 0px; } 100% { translate: 0px 0px; } }
+@keyframes paints-li-paints-card-translate-m { 0% { translate: 0px calc(100% - var(--paints-spine)); } 100% { translate: 0px 0px; } }
+}

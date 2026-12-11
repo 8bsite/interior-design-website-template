@@ -1,0 +1,4 @@
+/* layout: from the HTML version's <style data-8b-part="layout"> block */
+@layer template.layout {
+  .wrap { width: 100%; padding-inline: var(--space-1); }
+}

@@ -1,0 +1,5 @@
+/* scene:alphabet: from the HTML version's <style data-8b-part="scene:alphabet"> block */
+@layer template.scenes {
+[data-8b-live] #alphabet .alphabet__g::before { transform: scale(var(--alphabet-dot, 0)); }
+[data-8b-live] #alphabet .alphabet__entry.is-reading .alphabet__letter { background: var(--color-4); }
+}
