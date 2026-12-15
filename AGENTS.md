@@ -14,7 +14,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md, `previews
 
 ## Keep
 - Every `id`, `data-8b-section`, `data-8b-motion` and `data-8b-part` (`section:<id>` styles, `scene:<id>` animation).
-- The parts `tokens`, `base`, `system`, `layers`, `layout`, `motion` and the `8b` style and script (motion runs only inside `@media (prefers-reduced-motion: no-preference)` and `@supports (animation-timeline: view())`, and the script checks the same), and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
+- The parts `tokens`, `base`, `system`, `layers`, `layout`, `motion` and the `8b` style and script (motion runs only inside `@media (prefers-reduced-motion: no-preference) and (scripting: enabled)` and `@supports (animation-timeline: view()) and (order: sibling-index())`, and the script checks the same), and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
 - `style="--len:N"` = characters in that display line, spaces included: `Colour first` is 12.
 - The contact word "Bonjour" is split into one span per letter with style="--len:7" (the character count); change both together if the word changes. The Colour first pair has style="--len:12".
 - The Sittings section is drawn for four: the SVG chain places four rings at fixed cx positions (150, 383, 617, 850) with per-ring colours set by nth-child in the CSS, the sittings scene CSS slides rings two to four by fixed distances (233, 467 and 700 px), and the steps grid has four columns; to change the number, edit the rings, their colours, those slide rules and the steps together.
@@ -51,7 +51,7 @@ All demo text, never to be invented:
 
 ## Known limits
 - Without JavaScript the Menu button cannot open the overlay and the form posts back to the page instead of showing the thank-you line; on phones the top links are hidden, but the footer repeats Method, Rooms, Paints, Prices and Questions.
-- Without CSS scroll-driven animation support (Firefox today) the page shows its finished layout with ordinary scrolling: the photos sit in their frames, the paint cards stand side by side in a grid, the daylight wall shows noon and the rings sit in their chain; the opening's load-in and the socket dot's drift still play, and the bar still hides on scroll. With reduced motion on, those stop too, while the bar still hides on scroll.
+- Without CSS scroll-driven animation support (older browsers) the page shows its finished layout with ordinary scrolling: the photos sit in their frames, the paint cards stand side by side in a grid, the daylight wall shows noon and the rings sit in their chain; the opening's load-in and the socket dot's drift still play, and the bar still hides on scroll. With reduced motion on, those stop too, while the bar still hides on scroll.
 - Counts are fixed in the scene CSS: six paint cards (--paints-n: 6 and one slide range per card class), four price rows on phones (nth-of-type rules) and four rings; an extra item stays still unless its rules are added.
 - The contact word's rising letters and the pink dot's hops onto the j are written in the contact scene CSS for Bonjour; a new word needs those rules rewritten, or the dot removed.
 - The A to Z wall and the sunlit wall are decorative and hidden from screen readers; the glossary and the hour list carry the content.
@@ -60,4 +60,4 @@ All demo text, never to be invented:
 - Fonts load from Google Fonts and photos from Unsplash, so a first visit needs a network connection.
 
 ## Check
-375 and 1440 px, reduced motion on, a browser without scroll-driven animations (Firefox: the finished static layout), console clean; `data-8b-placeholder` and Pervenche left only in class names.
+375 and 1440 px, reduced motion on, a browser older than Chrome 138, Safari 26.2 or Firefox 159 (the finished static layout), console clean; `data-8b-placeholder` and Pervenche left only in class names.
