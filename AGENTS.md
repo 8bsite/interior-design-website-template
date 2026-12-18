@@ -22,7 +22,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md, `previews
 - The six paint cards each take their colour from a class (paints__card--pervenche, --bonbon and so on), and the paints scene CSS gives each of those classes its own slide range; rename a class in the colour rule and the scene rules together.
 - Colours and fonts are variables in `:root` (`data-8b-part="tokens"`): `--color-1` #f6f6f9 (page ground, navigation bar, and text on the periwinkle bands and the menu overlay), `--color-2` #5767c2 (body text and headings, hairline rules, the quote, price and sittings bands, the menu overlay and the daylight wall), `--color-3` #fbb3c9 (glossary letter discs, the plus and ring tiles, the hover dot on buttons, one paint card, the open question icon), `--color-4` #dde833 (the Commissions and form buttons, price pills, the opening text tile's fill, one paint card and the daylight lamp), `--color-5` #242b68 (text on lime and pink surfaces, form text, the opening button, focus outlines and the darkest paint card); body text needs 4.5:1 contrast.
 - With reduced motion the page must read in full.
-- Keep the header comment and `<meta name="generator">`. Keep the "Design: 8B" footer link unless the site owner asks to remove it.
+- Keep the header comment (its copyright notice is the one condition of the MIT license) and `<meta name="generator">`. Keep the "Design: 8B" footer link unless the site owner asks to remove it.
 
 ## Replace
 - `data-8b-placeholder` (og-image, favicon, form, email, phone, social): real value in, attribute out; no value, remove the row (no image: drop `og:image`, set `twitter:card` to `summary`).
